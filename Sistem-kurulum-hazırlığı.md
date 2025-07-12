@@ -9,3 +9,17 @@ resimdeki gibi diskinizi seçtikten sonra sıfırlama işlemini başlatabilirsin
 Sonrasında indirdiğiniz iso dosyasını ventoy usb belleğine kopyalamak yeterli oluyor.
 
 > Güvenlik amaçlı usb belleği güvenli çıkar yapılması gerekiyor.
+
+sonrasında bilgisayarınızın modeline göre boot sıralamasında usb belleğiniz üst kısma çıkartmanız gerekmekte
+
+<img width="743" height="394" alt="resim" src="https://github.com/user-attachments/assets/a3e9e36b-e00e-4b67-bb4a-32834093bd66" />
+
+usb bellek seçildikten sonra ventoy ekranı gelecektir. Oradan Bismih Linux/Gnu seçmeniz gerekmektedir
+
+<img width="1066" height="600" alt="resim" src="https://github.com/user-attachments/assets/3fa379d3-7460-47b9-b760-b6276d7d1e6c" />
+
+canlı ortam açıldığında kendinize göre seçenekleri seçerek canlı masaüstü ortamından kurulum yapabilirsiniz
+
+
+
+
